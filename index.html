@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Skills Test</title>
+        <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+        <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+        <style>
+
+        body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #f3f4f6;
+    margin: 0;
+    padding: 24px
+        }
+        .card{
+    max-width:800px
+    ma0;  
+    background:#ffffff;
+    border-radius:6px;
+    padding:20px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.06);
+        }
+        h1{
+     text-align:center; color:rgb(113, 114, 119);
+        }
+        select, button{ 
+    width:100%;
+    padding:10px;
+    font-size:14px; 
+    margin-top:8px;
+    border:1px solid #a1a1a1;
+    border-radius:4px;}
+        #clubInfo{
+    margin-top:18px;
+    padding:16px;
+    background:#f5f5f5;
+    border-left:6px solid #3c3c40;
+    white-space:pre-wrap; 
+    font-family:monospace; }
+
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>School Club Information</h1>
+
+    <label for="clubSelect"><strong>Select a club:</strong></label>
+    <select id="clubSelect">
+      <option value="">choose a club</option>
+    </select>
+            
+    <button id="showBtn" py-click="display_club_info">Show Club Information</button>
+    
+    <div id="clubInfo"></div>
+  </div>
+
+        <script type="py" src="main.py"></script>
+    </body>
+</html>
+
+    
